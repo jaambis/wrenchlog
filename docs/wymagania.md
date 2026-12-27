@@ -17,7 +17,7 @@ w aplikacji .NET MAUI i policzyć na tej podstawie terminy serwisów.
 | Adapter | Vgate vLinker MS – zgodny z ELM327, Bluetooth 5.2 / BLE, Android i iOS, usypia się po 30 min |
 | Protokół | ISO 15765-4 CAN, 500 kb/s, 11-bit (`ATSP6`) |
 | Technologia | .NET MAUI (C#) |
-| Platformy | Android (POC), iOS (później – wymaga Maca lub buildu w chmurze) |
+| Platformy | Android (POC), iOS (później – wymaga Maca z Apple Silicon: aktualne .NET MAUI potrzebuje Xcode 27.3+, który nie działa na Macach z Intelem) |
 | Środowisko | Windows + Visual Studio, telefon z Androidem |
 | Dane | Lokalnie na telefonie (SQLite) |
 
@@ -106,7 +106,7 @@ teren, brody) interwały zwykle skraca się o połowę.
 - Historia kosztów, warsztaty, notatki.
 - Wiele pojazdów i konfigurowalne profile odczytu przebiegu.
 - Eksport / import danych, synchronizacja w chmurze.
-- Wersja na iOS.
+- Wersja na iOS (wymaga Maca z Apple Silicon lub Maca w chmurze; kod BLE i logika są wspólne, więc bez przepisywania).
 
 ## 8. Otwarte kwestie
 
